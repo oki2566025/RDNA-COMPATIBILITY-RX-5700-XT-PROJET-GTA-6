@@ -1,0 +1,75 @@
+# Fichiers modifiés / créés — inventaire (chemins complets vérifiés)
+
+Date inventaire : 2026-12-09
+Workspace : C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main
+GPU cible : AMD Radeon RX 5700 XT (RDNA1/gfx1010), mode Series S
+
+Règle : chemins complets réels uniquement (aucun chemin inventé). `emit/bary.rs` est signalé absent car introuvable sur disque.
+
+| Chemin complet | Nom | Modification réalisée | Taille (octets) | Date modification | SHA-256 | État validation |
+|---|---|---|---:|---|---|---|
+| `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main\crates\larp-gpu\src\amdgen.rs` | `amdgen.rs` | Correctif heap-index / workaround RDNA1+RDNA2 (heap_first_lane) — présent dans le package (baseline), non modifié par cette session. | 6328 | 2026-12-09 01:53:47 | `3912CB155C5F76EAB5DFC963EB47C70099C9B9133360B8C683F45C01DEA039A1` | Présent (baseline) |
+| `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main\crates\larp-shader\src\emit\lower.rs` | `lower.rs` | Fallback barycentrique phase 1 (set_barycentrics_supported/barycentrics_supported/LARP_BARY, chemin fallback quand barycentriques absentes) — modification session précédente. | 696062 | 2026-12-09 04:02:44 | `D8F2A5539A3D52D911A3805B5EEEBD7D4296F14CAE93AE9FDB252E84D359AF89` | Présent (modifié avant cette session) |
+| `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main\crates\larp-shader\src\emit\mod.rs` | `mod.rs` | Branchement émission/gestion barycentrique (phase 1) — modification session précédente. | 68015 | 2026-12-09 03:22:45 | `48C97913CC626A19C5F8963E8BA1BBF0F3BCDD78FEFCED23363D2F6AF55B27A5` | Présent (modifié avant cette session) |
+| `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main\crates\larp-shader\src\lib.rs` | `lib.rs` | Exposition/API nécessaire au fallback barycentrique — modification session précédente. | 6926 | 2026-12-09 03:22:53 | `6D2C25F793C5505BCF4804DDA023041C0340C82CD180F80D048406B94B658534` | Présent (modifié avant cette session) |
+| `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main\crates\larp-gpu\src\host.rs` | `host.rs` | Détection capacité barycentriques device + transmission traducteur + log host — modification session précédente. | 702105 | 2026-12-09 03:23:38 | `B662DDB4629B29EED26217EBCD9B3116C27185DE9A4CD2D450AA91E646F3FE0E` | Présent (modifié avant cette session) |
+| `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main\crates\larp-gpu\src\shader_cache.rs` | `shader_cache.rs` | Clé de cache incluant le bit/révision barycentriques — modification session précédente. | 30612 | 2026-12-09 03:23:20 | `2487F5A5D7F21B46AF26F4D5D4A7FFE270AA32643DC78C123C916522CCA1A414` | Présent (modifié avant cette session) |
+| `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main\crates\larp-gpu\src\pipeline\host.rs` | `host.rs` | Intégration pipeline côté host (bary/GS selon chemin existant) — baseline package. | 56096 | 2026-12-09 01:53:47 | `A55D87156288D142F696DB645AF42F99D3180BEA57F9E58C9F28AD538325CADE` | Présent (baseline) |
+| `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main\crates\larp-shader\src\emit\host.rs` | `host.rs` | Adaptation validation/émission host — baseline package. | 22900 | 2026-12-09 01:53:48 | `425EE84FDD20D6BE38EF8E42F4F8171A181BB8D908EB01DFC30CEC43E9206EB1` | Présent (baseline) |
+| `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main\crates\larp-shader\src\emit\key.rs` | `key.rs` | Révision clé cache barycentrique — baseline package. | 8994 | 2026-12-09 01:53:48 | `80243CB778C678D02EA26FB618B8F0D52EA57288D7B88B80CBAC73DC47C51657` | Présent (baseline) |
+| `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main\crates\larp-shader\src\emit\bary.rs` | `bary.rs` | Module Geometry Shader d'émulation barycentrique (demandé par mission). | - | - | - | **MANQUANT — fichier absent sur disque (introuvable).** |
+
+## Fichiers créés cette session (chemins complets)
+
+| Chemin complet | Nom | Rôle | Taille (octets) | Date modification | SHA-256 | État |
+|---|---|---|---:|---|---|---|
+| `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main\Lancer-SeriesS-DEBUG.bat` | `Lancer-SeriesS-DEBUG.bat` | Lanceur DEBUG Series S (point d'entrée). | 1942 | 2026-12-09 21:40:49 | `3C09B82E1CEA79E950FD02E8874574747E2F64C732195822E9B24305BF9B2B7B` | Créé physiquement + vérifié |
+| `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main\bin\Lancer-SeriesS-DEBUG.ps1` | `Lancer-SeriesS-DEBUG.ps1` | Pilote DEBUG (détection GPU/driver, options, D3D12 debug, logs horodatés, rapport). | 11306 | 2026-12-09 22:01:24 | `48A6C18871956B1176AD9168C8D23112A1CD162560FA1187418F2B17F7E2BBB7` | Créé physiquement + PARSE_OK |
+| `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main\dist\Lancer-SeriesS-DEBUG.bat` | `Lancer-SeriesS-DEBUG.bat` | Copie dist du lanceur DEBUG (preuve demandée). | 1942 | 2026-12-09 21:40:49 | `3C09B82E1CEA79E950FD02E8874574747E2F64C732195822E9B24305BF9B2B7B` | Créé/copié physiquement |
+| `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main\dist\bin\Lancer-SeriesS-DEBUG.ps1` | `Lancer-SeriesS-DEBUG.ps1` | Copie dist du pilote DEBUG. | 11306 | 2026-12-09 22:01:24 | `48A6C18871956B1176AD9168C8D23112A1CD162560FA1187418F2B17F7E2BBB7` | Copié physiquement |
+
+## Sauvegardes créées (chemins complets)
+
+- `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main-backup-20261209\bin\larp.exe` (copie binaire release)
+- `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main-backup-20261209\sources\modified\crates\larp-gpu\src\amdgen.rs`
+- `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main-backup-20261209\sources\modified\crates\larp-gpu\src\host.rs`
+- `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main-backup-20261209\sources\modified\crates\larp-gpu\src\shader_cache.rs`
+- `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main-backup-20261209\sources\modified\crates\larp-shader\src\lib.rs`
+- `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main-backup-20261209\sources\modified\crates\larp-shader\src\emit\key.rs`
+- `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main-backup-20261209\sources\modified\crates\larp-shader\src\emit\lower.rs`
+- `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main-backup-20261209\sources\modified\crates\larp-shader\src\emit\mod.rs`
+
+## Dist créé (preuve physique)
+
+- Dossier : `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main\dist`
+- Contient : `launcher.cmd`, `series-s.cmd`, `series-x.cmd`, `configure.cmd`, `options.ini`, `bindings.ini`, `game-dir.txt`, `BUILD.txt`, `README.txt`, `Lancer-SeriesS-DEBUG.bat`, `bin\larp.exe`, `bin\Lancer-SeriesS-DEBUG.ps1`, `bin\launch.ps1`, `bin\launcher.ps1`, `bin\configure.ps1`, DLLs/D3D12/dlss/fsr/shader-replace, `logs\DEBUG\`, `data\`, `cache\` (cache non recopié intégralement car volumineux 1.9 Go; dossier créé).
+- Remarque : le dist a été créé par copie (le root source reste intact).
+
+## Preuve d'exécution DEBUG (nouveaux logs de cette session)
+
+- Lanceur exécuté : `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main\Lancer-SeriesS-DEBUG.bat` (via cmd /c, puis debug PS1)
+- Dossiers horodatés créés (nouveaux) :
+  - `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main\logs\DEBUG\20261209-214231\` (vide, échec avant lancement - bug Get-PSDrive)
+  - `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main\logs\DEBUG\20261209-214327\` (vide, échec avant lancement - bug Round)
+  - `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main\logs\DEBUG\20261209-214339\` (play.log 180528, system.log 787, debug-report.txt 181500)
+  - `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main\logs\DEBUG\20261209-215356\` (run instrumenté, logs générés)
+  - `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main\logs\DEBUG\20261209-220133\` (play.log 128276, system.log 787, debug-report.txt 129248; exit 0)
+  - `C:\Users\OKI\AppData\Local\AmericasLauncher\larp-main\logs\DEBUG\20261209-220530\` (play.log 138082, system.log 786, debug-report.txt 139054)
+
+## Résultat diagnostic (logs DEBUG 20261209-220530, le plus récent complet)
+
+- GPU détecté : AMD Radeon RX 5700 XT (driver 32.0.21045.29003)
+- `host device: barycentrics barycentrics_supported=false` (fallback barycentrique actif côté host)
+- `host device: mesh shaders supported=false`
+- `host ray tracing: the device's ray-tracing tier 0.0` (DXR off)
+- Pipelines refusés : **64** (tous `compute`, `E_INVALIDARG 0x80070057`)
+- Aucun refus graphique VS+PS observé dans ce run.
+- Symptôme utilisateur reporté (non validé par capture ici) : visuel/personnages/cheveux visibles mais rendu incohérent + scintillements blancs (cheveux/poils/arbres/ciel/LOD). Cause non confirmée à ce stade; nécessite analyse ciblée des shaders concernés sur le run DEBUG.
+
+## Limites / non fait (transparent)
+
+- Aucun code shader/Rust modifié pendant cette session (uniquement création lanceur DEBUG + dist + backup + inventaire).
+- `emit/bary.rs` demandé par mission : **non créé** (absent). L'émulation barycentrique GS complète n'a pas été implémentée dans cette session.
+- Pas de recompilation, pas de nouveau binaire Release produit cette session.
+- Pas de test visuel physique possible par moi; seul le lancement DEBUG + collecte logs a été exécuté.
+- Les 64 refus restants sont compute (DXR/tier/structure/replace-related context à confirmer par analyse ciblée), pas le chemin graphique barycentrique.
